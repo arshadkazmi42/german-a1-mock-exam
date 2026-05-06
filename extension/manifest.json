@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Goethe A1 Mock Exam",
+  "version": "0.1.0",
+  "description": "AI-driven Goethe-Zertifikat A1 (Start Deutsch 1) mock exam — Hoeren, Lesen, Schreiben, Sprechen.",
+  "permissions": ["storage"],
+  "host_permissions": ["http://localhost:8787/*", "http://127.0.0.1:8787/*"],
+  "action": {
+    "default_title": "Goethe A1 Mock Exam"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["newtab.html"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

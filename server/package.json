@@ -1,0 +1,17 @@
+{
+  "name": "german-a1-mock-exam-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Localhost bridge between the German A1 mock exam Chrome extension and the local Claude CLI.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  }
+}
